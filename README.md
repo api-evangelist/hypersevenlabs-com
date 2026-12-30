@@ -64,23 +64,106 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HyperSeven CAD is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+HyperSeven CAD provides advanced computer‑aided design (CAD) software solutions tailored for engineering, architecture, and product design professionals. The company focuses on delivering cloud‑enabled, collaborative design tools that integrate with modern workflows, offering features such as parametric modeling, real‑time rendering, and extensive plugin ecosystems. HyperSeven CAD aims to streamline the design process, improve team productivity, and support the full product development lifecycle from concept through manufacturing.
 
-**Areas:** Company
+**Areas:** Company · CAD · Engineering · Design · Cloud
 
 ## HyperSeven CAD on APIs.io
 
 Everything profiled for HyperSeven CAD is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hypersevenlabs-com/](https://apis.io/providers/hypersevenlabs-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [HyperSeven CAD Do API](https://apis.io/apis/hypersevenlabs-com/hypersevenlabs-com-do-api/) — The Do API from HyperSeven CAD, for do.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [HyperSeven CAD Agentic Access](https://apis.io/agentic-access/hypersevenlabs-com/hypersevenlabs-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HyperSeven CAD API Rules](https://apis.io/rules/hypersevenlabs-com/hypersevenlabs-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [HyperSeven CAD Authentication](https://apis.io/security/hypersevenlabs-com/hypersevenlabs-com-authentication/)
+- [HyperSeven CAD Domain Security](https://apis.io/security/hypersevenlabs-com/hypersevenlabs-com-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://hypersevenlabs.com/)
+- [Changelog](https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-x64.dmg)
+- [Terms of service](https://hypersevenlabs.com/terms)
+- [Privacy policy](https://hypersevenlabs.com/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/hypersevenlabs-com/](https://apis.io/providers/hypersevenlabs-com/).
+**Kin Score 38.3** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 51.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 17.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 30.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hypersevenlabs-com/](https://apis.io/providers/hypersevenlabs-com/).
 
 ## How this profile is made
 
